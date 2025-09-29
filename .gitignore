@@ -1,0 +1,44 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# --- Virtual Environments ---
+.venv/
+venv/
+ENV/
+env/
+*.env
+
+# --- IDE / Editor files ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS-specific files ---
+.DS_Store
+Thumbs.db
+
+# --- Logs and databases ---
+*.log
+*.sqlite3
+
+# --- Secrets ---
+secret_key.py
+*.pem
+*.key
+*.json
+
+# --- Build / packaging ---
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- Jupyter Notebook checkpoints ---
+.ipynb_checkpoints/
+ 
+ 
